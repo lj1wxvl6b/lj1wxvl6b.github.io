@@ -1,0 +1,1114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一二三四高清版_高清影视资源专题_4K修复与在线观看指南</title>
+<meta name="description" content="一二三四高清版是聚焦高清影视资源的专题站，整理4K修复片单、蓝光原盘对比、在线观看码率规则与最新上线动态，适合追求画质的影迷参考。">
+<meta name="keywords" content="4K修复片单,蓝光原盘,在线观看码率,HDR画质,高清影视资源">
+<style>
+:root{
+  --bg:#0b0f16;
+  --bg-soft:#111827;
+  --panel:#151d2b;
+  --panel-2:#1b2536;
+  --line:#26324a;
+  --line-soft:#1e2839;
+  --txt:#e8edf6;
+  --txt-2:#a8b4c9;
+  --txt-3:#75839c;
+  --brand:#3ddc97;
+  --brand-2:#22b8cf;
+  --accent:#f5a524;
+  --danger:#f0556c;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --maxw:1300px;
+  --sticky:96px;
+  --font:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font);
+  background:
+    radial-gradient(900px 420px at 12% -8%,rgba(61,220,151,.10),transparent 60%),
+    radial-gradient(760px 380px at 92% 0%,rgba(34,184,207,.10),transparent 62%),
+    var(--bg);
+  color:var(--txt);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{line-height:1.35;font-weight:700}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px}
+
+/* ============ 吸顶公告条 + 页头 ============ */
+.sticky-wrap{
+  position:sticky;top:0;z-index:60;
+  backdrop-filter:blur(12px);
+  background:rgba(11,15,22,.90);
+  border-bottom:1px solid var(--line-soft);
+}
+.notice-bar{
+  background:linear-gradient(90deg,rgba(61,220,151,.16),rgba(34,184,207,.14));
+  border-bottom:1px solid rgba(61,220,151,.22);
+  font-size:13px;
+  color:#cfeee0;
+}
+.notice-bar .inner{
+  max-width:var(--maxw);margin:0 auto;padding:8px 20px;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+}
+.notice-tag{
+  flex:none;font-size:11px;letter-spacing:.08em;
+  background:var(--brand);color:#062015;font-weight:700;
+  padding:2px 8px;border-radius:4px;
+}
+.notice-bar .links{margin-left:auto;display:flex;gap:14px;font-size:12px;color:#9fd8c0}
+.notice-bar .links a:hover{color:#fff;text-decoration:underline}
+
+.site-header .inner{
+  max-width:var(--maxw);margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{width:38px;height:38px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text b{font-size:18px;letter-spacing:.02em}
+.brand-text span{font-size:11px;color:var(--txt-3);letter-spacing:.18em}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap}
+.main-nav a{
+  font-size:14px;color:var(--txt-2);padding:7px 11px;border-radius:8px;
+  transition:.18s;
+}
+.main-nav a:hover{color:var(--txt);background:var(--panel-2)}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:210px;background:var(--panel);border:1px solid var(--line);
+  color:var(--txt);border-radius:999px;padding:8px 14px 8px 34px;
+  font-size:13px;font-family:inherit;transition:.2s;
+}
+.search-box input::placeholder{color:var(--txt-3)}
+.search-box input:focus{width:250px;border-color:var(--brand);outline:none}
+.search-box svg{position:absolute;left:11px;width:15px;height:15px;color:var(--txt-3);pointer-events:none}
+.btn-ghost{
+  font-size:13px;border:1px solid var(--line);border-radius:999px;
+  padding:7px 15px;color:var(--txt-2);transition:.2s;white-space:nowrap;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.search-feedback{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px 10px;
+  font-size:12.5px;color:var(--accent);display:none;
+}
+.search-feedback.show{display:block}
+
+/* ============ 布局 ============ */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:26px 20px 0}
+.layout{
+  display:grid;
+  grid-template-columns:172px minmax(0,1fr) 268px;
+  gap:26px;
+  align-items:start;
+}
+section[id],article[id],div[id]{scroll-margin-top:var(--sticky)}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:22px;
+  background:
+    radial-gradient(620px 300px at 82% 8%,rgba(61,220,151,.16),transparent 62%),
+    radial-gradient(500px 260px at 8% 96%,rgba(34,184,207,.14),transparent 60%),
+    linear-gradient(160deg,#131c2b,#0d1420 70%);
+  padding:38px 40px 34px;
+  margin-bottom:26px;
+  display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);
+  gap:34px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:.14em;color:var(--brand);
+  border:1px solid rgba(61,220,151,.35);border-radius:999px;
+  padding:4px 12px;margin-bottom:16px;
+}
+.hero-eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--brand);display:block}
+.hero h1{
+  font-size:clamp(30px,4vw,46px);
+  letter-spacing:.01em;
+  background:linear-gradient(96deg,#ffffff,#9df3cd 55%,#7fdcf0);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin-bottom:14px;
+}
+.hero p.lead{color:var(--txt-2);font-size:15px;max-width:36em;margin-bottom:22px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn-primary{
+  background:linear-gradient(120deg,var(--brand),#2ec7b0);
+  color:#05231a;font-weight:700;font-size:14px;
+  padding:11px 22px;border-radius:10px;transition:.2s;
+  box-shadow:0 8px 22px rgba(61,220,151,.22);
+}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 12px 26px rgba(61,220,151,.32)}
+.btn-line{
+  border:1px solid var(--line);color:var(--txt-2);font-size:14px;
+  padding:11px 22px;border-radius:10px;transition:.2s;
+}
+.btn-line:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.hero-stats{display:flex;gap:30px;flex-wrap:wrap}
+.hero-stats div b{display:block;font-size:22px;color:var(--brand);font-variant-numeric:tabular-nums}
+.hero-stats div span{font-size:12px;color:var(--txt-3)}
+.hero-visual{position:relative;display:flex;justify-content:center}
+.hero-visual svg{width:100%;max-width:340px;height:auto;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+
+/* ============ 左频道栏 ============ */
+.channel-rail{
+  position:sticky;top:calc(var(--sticky) + 8px);
+  background:var(--panel);border:1px solid var(--line-soft);
+  border-radius:var(--radius);padding:14px 10px;
+}
+.channel-rail h2{
+  font-size:11px;letter-spacing:.2em;color:var(--txt-3);
+  padding:2px 10px 10px;border-bottom:1px solid var(--line-soft);margin-bottom:8px;
+}
+.channel-rail ul{display:flex;flex-direction:column;gap:2px}
+.channel-rail a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  font-size:13.5px;color:var(--txt-2);padding:8px 10px;border-radius:8px;transition:.16s;
+}
+.channel-rail a:hover{background:var(--panel-2);color:var(--brand)}
+.channel-rail a em{font-style:normal;font-size:11px;color:var(--txt-3)}
+
+/* ============ 主内容通用 ============ */
+.block{
+  background:var(--panel);border:1px solid var(--line-soft);
+  border-radius:var(--radius);padding:24px 26px;margin-bottom:22px;
+}
+.block-head{display:flex;align-items:baseline;gap:14px;margin-bottom:6px;flex-wrap:wrap}
+.block-head h2{font-size:20px;letter-spacing:.01em}
+.block-head .sub{font-size:12.5px;color:var(--txt-3)}
+.block-head .more{margin-left:auto;font-size:12.5px;color:var(--brand-2)}
+.block-head .more:hover{text-decoration:underline}
+.block-desc{font-size:13.5px;color:var(--txt-3);margin-bottom:18px}
+.sec-num{
+  font-size:12px;color:var(--brand);font-variant-numeric:tabular-nums;
+  border:1px solid rgba(61,220,151,.3);border-radius:6px;padding:1px 7px;
+}
+
+/* 领域概览 */
+.overview p{font-size:14.5px;color:var(--txt-2);margin-bottom:12px}
+.overview p strong{color:var(--txt)}
+.overview p:last-child{margin-bottom:0}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:16px}
+.card{
+  background:var(--panel-2);border:1px solid var(--line-soft);border-radius:12px;
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{border-color:rgba(61,220,151,.5);transform:translateY(-2px)}
+.card-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#0e1521}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .card-thumb img{transform:scale(1.04)}
+.card-badge{
+  position:absolute;top:9px;left:9px;font-size:11px;
+  background:rgba(6,18,14,.82);color:var(--brand);border:1px solid rgba(61,220,151,.4);
+  padding:2px 8px;border-radius:5px;backdrop-filter:blur(4px);
+}
+.card-score{
+  position:absolute;bottom:9px;right:9px;font-size:12px;font-weight:700;
+  color:var(--accent);background:rgba(0,0,0,.72);padding:1px 8px;border-radius:5px;
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15px;line-height:1.4}
+.card-body p{font-size:12.5px;color:var(--txt-3);line-height:1.65;flex:1}
+.tag-row{display:flex;gap:6px;flex-wrap:wrap}
+.tag{
+  font-size:11px;color:var(--txt-2);background:rgba(255,255,255,.045);
+  border:1px solid var(--line);padding:1px 7px;border-radius:5px;
+}
+.card-meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--txt-3)}
+
+/* 最新更新列表 */
+.update-list{display:flex;flex-direction:column}
+.update-item{
+  display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;
+  padding:11px 0;border-bottom:1px dashed var(--line-soft);
+}
+.update-item:last-child{border-bottom:none}
+.update-time{font-size:12px;color:var(--brand-2);font-variant-numeric:tabular-nums}
+.update-main b{font-size:14px;font-weight:600}
+.update-main span{display:block;font-size:12.5px;color:var(--txt-3)}
+.update-tag{font-size:11px;color:var(--txt-3);border:1px solid var(--line);padding:1px 7px;border-radius:5px;white-space:nowrap}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.cat-item{
+  border:1px solid var(--line-soft);border-radius:10px;padding:13px 14px;
+  background:linear-gradient(150deg,rgba(61,220,151,.05),transparent);
+  transition:.18s;
+}
+.cat-item:hover{border-color:rgba(61,220,151,.45);background:linear-gradient(150deg,rgba(61,220,151,.12),transparent)}
+.cat-item b{display:block;font-size:14px;margin-bottom:3px}
+.cat-item span{font-size:11.5px;color:var(--txt-3)}
+
+/* 深度解析 */
+.deep h3{
+  font-size:16px;margin:20px 0 9px;padding-left:11px;
+  border-left:3px solid var(--brand);line-height:1.3;
+}
+.deep h3:first-of-type{margin-top:4px}
+.deep p{font-size:14px;color:var(--txt-2);margin-bottom:11px}
+.deep ul{margin:0 0 13px 4px;display:flex;flex-direction:column;gap:7px}
+.deep li{font-size:13.5px;color:var(--txt-2);padding-left:16px;position:relative}
+.deep li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:2px;background:var(--brand-2);opacity:.75}
+.deep li b{color:var(--txt)}
+
+/* 观看路径（编号步骤） */
+.steps{display:flex;flex-direction:column;gap:14px;counter-reset:step}
+.step{
+  display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;
+  padding:14px 16px;background:var(--panel-2);border-radius:11px;border:1px solid var(--line-soft);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:15px;font-weight:700;color:var(--brand);
+  display:flex;align-items:center;justify-content:center;
+  border-right:1px solid var(--line);padding-right:8px;
+}
+.step b{display:block;font-size:14px;margin-bottom:3px}
+.step span{font-size:13px;color:var(--txt-3)}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:9px}
+details{
+  background:var(--panel-2);border:1px solid var(--line-soft);border-radius:10px;
+  overflow:hidden;
+}
+details[open]{border-color:rgba(61,220,151,.35)}
+summary{
+  cursor:pointer;list-style:none;padding:13px 42px 13px 16px;position:relative;
+  font-size:14px;font-weight:600;transition:.18s;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);
+  font-size:18px;color:var(--brand);line-height:1;transition:.2s;
+}
+details[open] summary::after{content:"−"}
+summary:hover{color:var(--brand)}
+details p{padding:0 16px 14px;font-size:13.5px;color:var(--txt-2)}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:13px}
+.comment{
+  background:var(--panel-2);border:1px solid var(--line-soft);border-radius:11px;
+  padding:13px 15px;display:flex;flex-direction:column;gap:7px;
+}
+.comment-top{display:flex;align-items:center;gap:9px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:none;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;color:#04211a;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+.comment-top b{font-size:13px}
+.comment-top em{font-style:normal;font-size:11px;color:var(--txt-3);margin-left:auto}
+.comment p{font-size:13px;color:var(--txt-2);line-height:1.65}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:2px}
+.news-item{
+  display:grid;grid-template-columns:88px minmax(0,1fr);gap:16px;
+  padding:13px 0;border-bottom:1px dashed var(--line-soft);align-items:start;
+}
+.news-item:last-child{border-bottom:none}
+.news-item img{width:88px;height:62px;object-fit:cover;border-radius:7px;background:#0e1521}
+.news-main b{font-size:14px;display:block;margin-bottom:3px}
+.news-main span{font-size:12.5px;color:var(--txt-3);display:block}
+.news-main time{font-size:11.5px;color:var(--brand-2);display:block;margin-top:4px}
+
+/* 相关推荐标签 */
+.reco-tags{display:flex;flex-wrap:wrap;gap:9px}
+.reco-tags a{
+  font-size:13px;color:var(--txt-2);border:1px solid var(--line);
+  border-radius:999px;padding:5px 14px;transition:.18s;background:rgba(255,255,255,.02);
+}
+.reco-tags a:hover{border-color:var(--brand);color:var(--brand);background:rgba(61,220,151,.08)}
+
+/* 榜单 */
+.rank-list{display:flex;flex-direction:column;gap:2px}
+.rank-item{
+  display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:center;
+  padding:10px 0;border-bottom:1px dashed var(--line-soft);
+}
+.rank-item:last-child{border-bottom:none}
+.rank-no{font-size:16px;font-weight:800;color:var(--txt-3);font-variant-numeric:tabular-nums;text-align:center}
+.rank-item:nth-child(1) .rank-no{color:var(--accent)}
+.rank-item:nth-child(2) .rank-no{color:#c9d6ea}
+.rank-item:nth-child(3) .rank-no{color:#c98a5b}
+.rank-main b{font-size:14px;font-weight:600}
+.rank-main span{display:block;font-size:12px;color:var(--txt-3)}
+.rank-heat{font-size:12px;color:var(--brand);font-variant-numeric:tabular-nums}
+
+/* ============ 右侧辅助栏 ============ */
+.side{display:flex;flex-direction:column;gap:18px;position:sticky;top:calc(var(--sticky) + 8px)}
+.side-box{
+  background:var(--panel);border:1px solid var(--line-soft);
+  border-radius:var(--radius);padding:16px 16px 14px;
+}
+.side-box h2{
+  font-size:13px;letter-spacing:.06em;color:var(--txt);
+  padding-bottom:9px;margin-bottom:11px;border-bottom:1px solid var(--line-soft);
+  display:flex;align-items:center;gap:7px;
+}
+.side-box h2::before{content:"";width:3px;height:13px;border-radius:2px;background:var(--brand)}
+.hot-list{display:flex;flex-direction:column;gap:9px}
+.hot-list li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px;font-size:13px;align-items:baseline}
+.hot-list li i{font-style:normal;font-size:11px;color:var(--txt-3);font-variant-numeric:tabular-nums}
+.hot-list li a:hover{color:var(--brand)}
+.hot-list li span{display:block;font-size:11px;color:var(--txt-3)}
+.timeline{display:flex;flex-direction:column;gap:0;position:relative;padding-left:14px}
+.timeline::before{content:"";position:absolute;left:3px;top:6px;bottom:6px;width:1px;background:var(--line)}
+.tl-item{position:relative;padding:0 0 13px 0;font-size:12.5px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;left:-14px;top:6px;width:7px;height:7px;border-radius:50%;background:var(--panel);border:1.5px solid var(--brand)}
+.tl-item time{display:block;font-size:11px;color:var(--brand-2);margin-bottom:1px}
+.tl-item span{color:var(--txt-2)}
+.side-note{font-size:12px;color:var(--txt-3);line-height:1.75}
+
+/* ============ 页尾 ============ */
+.site-footer{
+  margin-top:34px;border-top:1px solid var(--line-soft);
+  background:linear-gradient(180deg,transparent,rgba(21,29,43,.6));
+}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:36px 20px 22px}
+.footer-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:30px;margin-bottom:26px}
+.footer-brand b{font-size:17px;display:block;margin-bottom:8px}
+.footer-brand p{font-size:12.5px;color:var(--txt-3);max-width:26em;line-height:1.75}
+.footer-col h3{font-size:12.5px;color:var(--txt);margin-bottom:10px;letter-spacing:.05em}
+.footer-col a{display:block;font-size:12.5px;color:var(--txt-3);padding:3px 0;transition:.16s}
+.footer-col a:hover{color:var(--brand)}
+.footer-bottom{
+  border-top:1px solid var(--line-soft);padding-top:16px;
+  font-size:11.5px;color:var(--txt-3);display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;
+}
+.footer-bottom p{line-height:1.8}
+
+/* ============ 响应式 ============ */
+@media (max-width:1180px){
+  .layout{grid-template-columns:158px minmax(0,1fr) 244px;gap:20px}
+  .hero{padding:32px 30px}
+  .search-box input{width:170px}
+  .search-box input:focus{width:200px}
+}
+@media (max-width:1024px){
+  :root{--sticky:88px}
+  .layout{grid-template-columns:minmax(0,1fr) 250px;gap:20px}
+  .channel-rail{
+    position:static;grid-column:1/-1;order:-1;
+    padding:10px 12px;
+  }
+  .channel-rail h2{display:none}
+  .channel-rail ul{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .channel-rail a{font-size:13px;padding:6px 11px;background:var(--panel-2)}
+  .channel-rail a em{display:none}
+  .hero{grid-template-columns:1fr;gap:20px}
+  .hero-visual{display:none}
+  .main-nav{display:none}
+  .side{position:static}
+}
+@media (max-width:740px){
+  :root{--sticky:104px}
+  .wrap{padding:18px 14px 0}
+  .layout{grid-template-columns:minmax(0,1fr);gap:16px}
+  .notice-bar .inner{padding:7px 14px;font-size:12px;gap:8px}
+  .notice-bar .links{display:none}
+  .site-header .inner{padding:10px 14px;gap:12px;flex-wrap:wrap}
+  .brand-text b{font-size:16px}
+  .header-tools{width:100%;margin-left:0}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .search-box input:focus{width:100%}
+  .btn-ghost{display:none}
+  .hero{padding:24px 20px 22px;border-radius:18px}
+  .hero h1{font-size:29px}
+  .hero-stats{gap:20px}
+  .block{padding:18px 16px;border-radius:12px}
+  .block-head h2{font-size:17px}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+  .card-body h3{font-size:13.5px}
+  .update-item{grid-template-columns:52px minmax(0,1fr);gap:10px}
+  .update-tag{display:none}
+  .comments{grid-template-columns:1fr}
+  .news-item{grid-template-columns:70px minmax(0,1fr);gap:12px}
+  .news-item img{width:70px;height:52px}
+  .footer-top{grid-template-columns:1fr 1fr;gap:22px}
+  .footer-brand{grid-column:1/-1}
+  .cat-grid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
+}
+@media (max-width:400px){
+  .card-grid{grid-template-columns:1fr 1fr}
+  .hero-actions .btn-primary,.hero-actions .btn-line{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="notice-bar">
+    <div class="inner">
+      <span class="notice-tag">更新</span>
+      <span>本周新增 14 部 4K 修复片源，《雾港》第二季第 6 集已上线，蓝光原盘比对表同步刷新</span>
+      <div class="links">
+        <a href="#latest">查看更新流</a>
+        <a href="#rank">画质榜</a>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="#top" aria-label="一二三四高清版 首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="一二三四高清版图形标志">
+          <defs>
+            <linearGradient id="lgBrand" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#3ddc97"/>
+              <stop offset="1" stop-color="#22b8cf"/>
+            </linearGradient>
+          </defs>
+          <rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="#0f1826" stroke="url(#lgBrand)" stroke-width="1.6"/>
+          <rect x="9" y="11" width="22" height="14" rx="2.6" fill="none" stroke="url(#lgBrand)" stroke-width="1.8"/>
+          <path d="M17.5 15.2v6l5.4-3z" fill="#3ddc97"/>
+          <rect x="9" y="28" width="7" height="3" rx="1.2" fill="#22b8cf"/>
+          <rect x="18" y="28" width="4" height="3" rx="1.2" fill="#3ddc97" opacity=".7"/>
+          <rect x="24" y="28" width="7" height="3" rx="1.2" fill="#22b8cf" opacity=".5"/>
+        </svg>
+        <span class="brand-text">
+          <b>一二三四高清版</b>
+          <span>HD · 4K 修复片库</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#overview">画质概览</a>
+        <a href="#featured">精选片单</a>
+        <a href="#latest">更新动态</a>
+        <a href="#category">分类</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">观看路径</a>
+        <a href="#faq">问答</a>
+        <a href="#comments">影迷评论</a>
+      </nav>
+      <div class="header-tools">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/>
+          </svg>
+          <input type="search" id="siteSearch" placeholder="搜索片名 / 类型 / 画质" aria-label="站内内容搜索">
+        </div>
+        <a class="btn-ghost" href="#featured">片单速览</a>
+      </div>
+    </div>
+    <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+  </header>
+</div>
+
+<div class="wrap" id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-copy">
+      <span class="hero-eyebrow"><i></i>4K 修复 · 蓝光原盘 · 码率实测</span>
+      <h1 id="heroTitle">一二三四高清版</h1>
+      <p class="lead">把「画质」当成一门可以量化的功课：这里是修复片源的版本对照、码率与 HDR 参数记录、以及每周更新的高清上线情报。先看清版本，再决定值不值得投入两小时。</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#featured">查看本周精选片单</a>
+        <a class="btn-line" href="#deep">读懂版本差异</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1,286</b><span>收录高清条目</span></div>
+        <div><b>318</b><span>4K 修复版本</span></div>
+        <div><b>每周三</b><span>更新比对表</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 340 300" role="presentation">
+        <defs>
+          <linearGradient id="screenG" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#1d3a4a"/><stop offset="1" stop-color="#122030"/>
+          </linearGradient>
+          <linearGradient id="beamG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#3ddc97" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#3ddc97" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <rect x="34" y="42" width="272" height="158" rx="12" fill="url(#screenG)" stroke="#2c4258" stroke-width="1.5"/>
+        <rect x="34" y="42" width="272" height="158" rx="12" fill="none" stroke="#3ddc97" stroke-opacity=".22" stroke-width="1.5"/>
+        <rect x="52" y="60" width="150" height="9" rx="4.5" fill="#3ddc97" opacity=".55"/>
+        <rect x="52" y="78" width="104" height="7" rx="3.5" fill="#22b8cf" opacity=".38"/>
+        <g opacity=".85">
+          <rect x="52" y="100" width="72" height="46" rx="5" fill="#24384c"/>
+          <rect x="132" y="100" width="72" height="46" rx="5" fill="#2b4459"/>
+          <rect x="212" y="100" width="72" height="46" rx="5" fill="#24384c"/>
+          <rect x="52" y="156" width="150" height="30" rx="5" fill="#1c2d3e"/>
+          <path d="M62 171h30M100 171h44M152 171h40" stroke="#3ddc97" stroke-opacity=".4" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <path d="M170 200 L170 224" stroke="#3ddc97" stroke-width="2" opacity=".55"/>
+        <rect x="118" y="224" width="104" height="9" rx="4.5" fill="#2c4258"/>
+        <path d="M0 268 L340 268" stroke="#26324a" stroke-width="1"/>
+        <g opacity=".9">
+          <rect x="70" y="250" width="10" height="10" rx="2" fill="#3ddc97"/>
+          <rect x="88" y="250" width="10" height="10" rx="2" fill="#22b8cf" opacity=".8"/>
+          <rect x="106" y="250" width="10" height="10" rx="2" fill="#3ddc97" opacity=".5"/>
+          <rect x="124" y="250" width="10" height="10" rx="2" fill="#22b8cf" opacity=".4"/>
+          <text x="150" y="260" fill="#75839c" font-size="11" font-family="sans-serif">BITRATE 24.6 Mbps</text>
+        </g>
+        <rect x="34" y="42" width="272" height="158" rx="12" fill="url(#beamG)" opacity=".12"/>
+      </svg>
+    </div>
+  </section>
+
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="channel-rail" aria-labelledby="channelTitle">
+      <h2 id="channelTitle">频道索引</h2>
+      <nav aria-label="频道导航">
+        <ul>
+          <li><a href="#category">4K 修复 <em>318</em></a></li>
+          <li><a href="#category">蓝光原盘 <em>142</em></a></li>
+          <li><a href="#category">HDR 片源 <em>96</em></a></li>
+          <li><a href="#category">悬疑剧场 <em>87</em></a></li>
+          <li><a href="#category">科幻史诗 <em>64</em></a></li>
+          <li><a href="#category">自然纪录 <em>58</em></a></li>
+          <li><a href="#category">动画短片 <em>73</em></a></li>
+          <li><a href="#category">经典老片 <em>110</em></a></li>
+          <li><a href="#rank">画质榜单 <em>Top10</em></a></li>
+          <li><a href="#news">版本资讯 <em>6</em></a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- 主内容 -->
+    <main>
+
+      <!-- 1 领域概览 -->
+      <section class="block overview" id="overview" aria-labelledby="overviewTitle">
+        <div class="block-head">
+          <span class="sec-num">01</span>
+          <h2 id="overviewTitle">高清影视资源包含哪些方向</h2>
+        </div>
+        <p class="block-desc">先分清「片源」与「版本」，再谈画质。</p>
+        <p><strong>一二三四高清版</strong>关注的是同一部作品的多种呈现方式：同一部电影可能同时存在院线数字版、流媒体压缩版、4K 修复版与蓝光原盘四种形态，码率从 8 Mbps 到 90 Mbps 不等，暗部细节和胶片颗粒的保留程度差别明显。理解这些差异，比单纯看分辨率数字更有意义。</p>
+        <p>当前值得关注的方向大致分为五类：一是老片的 <strong>4K 修复</strong>，重点在颗粒保留与色彩还原是否忠于原始底片；二是新片的 <strong>HDR10 / 杜比视界</strong> 版本，考察高光是否溢出、暗场是否死黑；三是剧集类的分集码率记录，尤其悬疑与科幻题材夜景戏多，压缩痕迹最容易暴露；四是纪录片与自然类目，长镜头与微距画面考验编码器的动态分配；五是动画与经典老片，线条边缘和色带问题最能看出修复诚意。</p>
+        <p>对普通观众而言，更实用的判断维度是「观看设备 + 片源规格」是否匹配。1080P 屏幕配 4K 原盘并不会带来成倍提升，反而可能因解码负载导致卡顿；而一台支持 HDR 的显示器若只喂 SDR 片源，则浪费了亮度空间。以下片单与解析都围绕这个匹配逻辑展开。</p>
+      </section>
+
+      <!-- 2 精选内容推荐 -->
+      <section class="block" id="featured" aria-labelledby="featuredTitle">
+        <div class="block-head">
+          <span class="sec-num">02</span>
+          <h2 id="featuredTitle">本周精选片单</h2>
+          <span class="sub">按画质诚意排序</span>
+          <a class="more" href="#rank">查看画质榜 →</a>
+        </div>
+        <p class="block-desc">每部都标注了版本类型与实测看点，避免只看封面下单。</p>
+        <div class="card-grid" id="cardGrid">
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/wugang4k12/400/300" width="400" height="300" loading="lazy" alt="雾港第一季4K修复版海港夜景封面">
+              <span class="card-badge">4K 修复</span>
+              <span class="card-score">9.2</span>
+            </div>
+            <div class="card-body">
+              <h3>雾港 第一季 4K 修复版</h3>
+              <p>基于原始底片重扫，夜戏噪点被保留而非抹平，第 3 集码头追逐段的暗部层次是本次修复最大看点。</p>
+              <div class="tag-row"><span class="tag">悬疑</span><span class="tag">夜景多</span><span class="tag">颗粒保留</span></div>
+              <div class="card-meta"><span>12 集全</span><span>码率 28 Mbps</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/xingjiyuanzheng07/400/300" width="400" height="300" loading="lazy" alt="星际远征杜比视界版太空舱画面封面">
+              <span class="card-badge">杜比视界</span>
+              <span class="card-score">9.0</span>
+            </div>
+            <div class="card-body">
+              <h3>星际远征 杜比视界版</h3>
+              <p>星云段高光峰值明显，HDR 版本比 SDR 多出一层气体纹理；飞船内部低照度场景需注意显示器是否支持局部调光。</p>
+              <div class="tag-row"><span class="tag">科幻</span><span class="tag">HDR</span><span class="tag">高光细节</span></div>
+              <div class="card-meta"><span>时长 148 分钟</span><span>峰值 1000 nit</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/beijiGuang25/400/300" width="400" height="300" loading="lazy" alt="极光之下自然纪录片冰川航拍封面">
+              <span class="card-badge">自然纪录</span>
+              <span class="card-score">8.8</span>
+            </div>
+            <div class="card-body">
+              <h3>极光之下 冰川篇</h3>
+              <p>航拍长镜头对编码器压力极大，本版在冰裂缝纹理与极光渐变上处理干净，几乎看不到色带。</p>
+              <div class="tag-row"><span class="tag">纪录片</span><span class="tag">渐变平滑</span><span class="tag">航拍</span></div>
+              <div class="card-meta"><span>6 集</span><span>帧率 60fps</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/laodianying31/400/300" width="400" height="300" loading="lazy" alt="旧城旧事经典老片4K修复街景封面">
+              <span class="card-badge">经典老片</span>
+              <span class="card-score">8.7</span>
+            </div>
+            <div class="card-body">
+              <h3>旧城旧事 4K 修复版</h3>
+              <p>1987 年胶片扫描，修复团队刻意保留轻微抖动与划痕，避免过度降噪带来的塑料感，适合老片爱好者细看。</p>
+              <div class="tag-row"><span class="tag">剧情</span><span class="tag">胶片质感</span><span class="tag">轻降噪</span></div>
+              <div class="card-meta"><span>时长 112 分钟</span><span>4:3 画幅</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/xuanyizhentan18/400/300" width="400" height="300" loading="lazy" alt="悬疑侦探社第二季雨夜推理场景封面">
+              <span class="card-badge">剧集</span>
+              <span class="card-score">8.5</span>
+            </div>
+            <div class="card-body">
+              <h3>悬疑侦探社 第二季</h3>
+              <p>雨夜戏占比高，分集码率在 12—16 Mbps 之间波动，第 5 集雨滴特写处可见轻微块状，建议选择更高码率版本。</p>
+              <div class="tag-row"><span class="tag">悬疑</span><span class="tag">雨戏多</span><span class="tag">码率波动</span></div>
+              <div class="card-meta"><span>更新至第 6 集</span><span>周更</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/donghuashipin42/400/300" width="400" height="300" loading="lazy" alt="纸上飞行动画短片手绘线条封面">
+              <span class="card-badge">动画短片</span>
+              <span class="card-score">8.6</span>
+            </div>
+            <div class="card-body">
+              <h3>纸上飞行 手绘短片集</h3>
+              <p>手绘线条在压缩后极易出现锯齿，本合集采用较高码率编码，边缘锐利度保持良好，适合投屏观看。</p>
+              <div class="tag-row"><span class="tag">动画</span><span class="tag">手绘</span><span class="tag">边缘锐利</span></div>
+              <div class="card-meta"><span>9 部短片</span><span>码率 20 Mbps</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/shenhaixinhao09/400/300" width="400" height="300" loading="lazy" alt="深海信号蓝光原盘海底探测画面封面">
+              <span class="card-badge">蓝光原盘</span>
+              <span class="card-score">9.1</span>
+            </div>
+            <div class="card-body">
+              <h3>深海信号 蓝光原盘</h3>
+              <p>深海场景以暗部为主，原盘保留了传感器噪点与水体悬浮物细节，是测试暗场表现的实用素材。</p>
+              <div class="tag-row"><span class="tag">惊悚</span><span class="tag">暗场测试</span><span class="tag">无损音轨</span></div>
+              <div class="card-meta"><span>时长 126 分钟</span><span>码率 62 Mbps</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/chengshibianYuan55/400/300" width="400" height="300" loading="lazy" alt="城市边缘独立电影街头黄昏封面">
+              <span class="card-badge">独立电影</span>
+              <span class="card-score">8.2</span>
+            </div>
+            <div class="card-body">
+              <h3>城市边缘</h3>
+              <p>手持摄影与自然光拍摄，画面本身带有粗粝感；高清版的价值在于保留黄昏时段的色温过渡，而非追求锐利。</p>
+              <div class="tag-row"><span class="tag">剧情</span><span class="tag">手持</span><span class="tag">色温过渡</span></div>
+              <div class="card-meta"><span>时长 98 分钟</span><span>2K 母版</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="latest" aria-labelledby="latestTitle">
+        <div class="block-head">
+          <span class="sec-num">03</span>
+          <h2 id="latestTitle">最新更新与上线动态</h2>
+          <span class="sub">近 7 天</span>
+        </div>
+        <p class="block-desc">按上线时间排序，含具体集数与版本变化。</p>
+        <ul class="update-list">
+          <li class="update-item"><span class="update-time">11-29</span><div class="update-main"><b>雾港 第二季 第 6 集</b><span>4K 版本同步上线，本集夜戏码率提升至 30 Mbps</span></div><span class="update-tag">剧集</span></li>
+          <li class="update-item"><span class="update-time">11-28</span><div class="update-main"><b>极光之下 冰川篇 全 6 集</b><span>60fps 版本补齐，修复了此前第 4 集的音画不同步</span></div><span class="update-tag">纪录</span></li>
+          <li class="update-item"><span class="update-time">11-28</span><div class="update-main"><b>深海信号 蓝光原盘</b><span>新增无损 DTS-HD 音轨，画质参数表已更新</span></div><span class="update-tag">原盘</span></li>
+          <li class="update-item"><span class="update-time">11-27</span><div class="update-main"><b>旧城旧事 4K 修复版</b><span>修复版第二批次上线，补充了 12 分钟删减片段</span></div><span class="update-tag">修复</span></li>
+          <li class="update-item"><span class="update-time">11-26</span><div class="update-main"><b>悬疑侦探社 第二季 第 5 集</b><span>高码率版本替换低码率源，雨戏块状问题缓解</span></div><span class="update-tag">替换</span></li>
+          <li class="update-item"><span class="update-time">11-25</span><div class="update-main"><b>星际远征 杜比视界版</b><span>补充了 IMAX 画幅段落，画面上下黑边会动态变化</span></div><span class="update-tag">HDR</span></li>
+          <li class="update-item"><span class="update-time">11-25</span><div class="update-main"><b>纸上飞行 手绘短片集</b><span>新增 2 部短片，均采用 20 Mbps 编码</span></div><span class="update-tag">动画</span></li>
+          <li class="update-item"><span class="update-time">11-24</span><div class="update-main"><b>城市边缘</b><span>上线 2K 母版，标注了手持镜头的原始抖动幅度</span></div><span class="update-tag">独立</span></li>
+          <li class="update-item"><span class="update-time">11-23</span><div class="update-main"><b>静默山脉 自然篇</b><span>新增 4K 版本，雪山高光段建议开启 HDR</span></div><span class="update-tag">纪录</span></li>
+          <li class="update-item"><span class="update-time">11-22</span><div class="update-main"><b>长夜列车 修复版</b><span>黑白片源的灰阶过渡重新调校，暗部不再糊成一片</span></div><span class="update-tag">修复</span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="category" aria-labelledby="categoryTitle">
+        <div class="block-head">
+          <span class="sec-num">04</span>
+          <h2 id="categoryTitle">按类型与版本找片</h2>
+          <span class="sub">8 个常用入口</span>
+        </div>
+        <p class="block-desc">分类名称即搜索词，点击可定位对应内容。</p>
+        <div class="cat-grid">
+          <a class="cat-item" href="#featured"><b>4K 修复</b><span>老片重扫 · 颗粒保留</span></a>
+          <a class="cat-item" href="#featured"><b>蓝光原盘</b><span>无损音轨 · 高码率</span></a>
+          <a class="cat-item" href="#featured"><b>HDR 片源</b><span>HDR10 · 杜比视界</span></a>
+          <a class="cat-item" href="#featured"><b>悬疑剧场</b><span>夜戏多 · 暗部考验</span></a>
+          <a class="cat-item" href="#featured"><b>科幻史诗</b><span>高光细节 · 大场面</span></a>
+          <a class="cat-item" href="#featured"><b>自然纪录</b><span>长镜头 · 渐变平滑</span></a>
+          <a class="cat-item" href="#featured"><b>动画短片</b><span>线条边缘 · 色带控制</span></a>
+          <a class="cat-item" href="#featured"><b>经典老片</b><span>胶片质感 · 画幅保留</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block deep" id="deep" aria-labelledby="deepTitle">
+        <div class="block-head">
+          <span class="sec-num">05</span>
+          <h2 id="deepTitle">深度解析：同一部片的四个版本差在哪</h2>
+        </div>
+        <p>以一部 2019 年的悬疑片为例，市面上常见的四个版本分别是：流媒体标准版、流媒体高码版、4K 修复版、蓝光原盘。它们的差别并不集中在分辨率上，而是分散在码率分配、降噪策略与色彩管理三个环节。</p>
+
+        <h3>码率不是越高越好，而是看分配方式</h3>
+        <p>总码率高，但如果编码器把码率平均分配，快速运动画面依然会糊。判断方式是看静态场景是否「过于干净」、运动场景是否出现块状。悬疑片的雨夜追逐、科幻片的粒子特效，都是码率分配的照妖镜。</p>
+        <ul>
+          <li><b>静态文戏</b>：码率需求低，8—10 Mbps 足以，过高反而浪费存储。</li>
+          <li><b>夜景与雨雪</b>：需要 18 Mbps 以上，且要求编码器识别噪点与雾气的差异。</li>
+          <li><b>颗粒胶片</b>：颗粒是随机高频信息，压缩算法容易误判为噪点抹掉，这是修复版最常翻车的地方。</li>
+        </ul>
+
+        <h3>降噪与锐化的取舍</h3>
+        <p>修复版常见的两种极端：一是降噪过头，人脸像塑料；二是锐化过头，边缘出现白边。较稳妥的做法是轻度降噪加自然锐化，保留原始颗粒。观看时可以把画面暂停在人物特写，观察皮肤纹理与发丝边缘——这是判断修复诚意最直接的方法。</p>
+
+        <h3>色彩管理与画幅</h3>
+        <p>老片的色彩还原常有两种路线：忠于原始放映拷贝的偏暖调，或按现代标准重新校准的中性调。两者没有绝对对错，但同一版本内不应出现前后色温跳变。画幅方面，部分修复版会保留原始遮幅比例，与流媒体裁切版相比，画面上下信息更多，这一点在对比观看时非常明显。</p>
+
+        <h3>音轨常被忽略</h3>
+        <p>蓝光原盘的价值有相当一部分在音轨：无损 DTS-HD 与流媒体压缩音轨在低频下潜和声场宽度上差距可闻。若使用耳机或回音壁观看，音轨规格值得纳入选择依据；若只用电视内置扬声器，则画质优先更合理。</p>
+      </section>
+
+      <!-- 6 观看路径 -->
+      <section class="block" id="guide" aria-labelledby="guideTitle">
+        <div class="block-head">
+          <span class="sec-num">06</span>
+          <h2 id="guideTitle">观看路径：先看什么、怎么判断</h2>
+        </div>
+        <p class="block-desc">从入门到进阶的四步顺序，按投入时间递增。</p>
+        <div class="steps">
+          <div class="step">
+            <div><b>先按题材定方向，别按分辨率挑片</b><span>悬疑、科幻、自然纪录对画质的敏感度不同，先选自己真正想看的类型，再比较版本。</span></div>
+          </div>
+          <div class="step">
+            <div><b>确认设备能力上限</b><span>屏幕是否支持 HDR、峰值亮度多少、解码是否吃力，决定了 4K 原盘对你是否有意义。</span></div>
+          </div>
+          <div class="step">
+            <div><b>用两个场景快速试片</b><span>暂停在人物特写看皮肤纹理，跳到夜戏看暗部是否死黑，两分钟就能判断版本质量。</span></div>
+          </div>
+          <div class="step">
+            <div><b>再决定是否投入原盘</b><span>只有当你确实在意音轨与颗粒质感时，高码率原盘的额外体积才值得。</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block" id="faq" aria-labelledby="faqTitle">
+        <div class="block-head">
+          <span class="sec-num">07</span>
+          <h2 id="faqTitle">常见问题</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>4K 修复版和普通 1080P 版差别大吗？</summary>
+            <p>差别主要在暗部细节与颗粒保留，而非清晰度数字。若片源本身是胶片拍摄且夜景多，修复版提升明显；若原片是早期数字拍摄，提升幅度有限。</p>
+          </details>
+          <details>
+            <summary>悬疑剧一般多久更新一集？</summary>
+            <p>国内平台多为周更，一次 1—2 集；海外剧集常见周更单集。高清版本通常比标清版晚数小时到一天上线，码率稳定需要再等一两天。</p>
+          </details>
+          <details>
+            <summary>HDR10 和杜比视界有什么区别？</summary>
+            <p>两者都用动态或静态元数据扩展亮度范围。杜比视界逐帧优化、兼容设备要求更高；HDR10 更通用但为静态元数据。片源与设备需同时支持才能体现差异。</p>
+          </details>
+          <details>
+            <summary>第一次接触高清片源，从哪部开始看比较好？</summary>
+            <p>建议从夜景与自然光兼具的纪录片入手，画面信息丰富且节奏舒缓，容易观察暗部与渐变表现；悬疑片的雨夜戏适合作为进阶测试。</p>
+          </details>
+          <details>
+            <summary>蓝光原盘体积那么大，值得吗？</summary>
+            <p>只有当你使用支持无损音轨的音响或耳机，并且确实在意胶片颗粒时，原盘的额外体积才有意义。纯手机观看没有必要。</p>
+          </details>
+          <details>
+            <summary>怎么判断一部片的高清版是不是「伪高清」？</summary>
+            <p>暂停在快速运动画面上看是否有块状，观察人物特写皮肤是否像蜡像，检查暗部是否整片死黑。三者任一明显，基本可判定为低码率拉伸或过度降噪。</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="block" id="comments" aria-labelledby="commentsTitle">
+        <div class="block-head">
+          <span class="sec-num">08</span>
+          <h2 id="commentsTitle">影迷评论</h2>
+          <span class="sub">14 条</span>
+        </div>
+        <div class="comments">
+          <div class="comment"><div class="comment-top"><span class="avatar">夜</span><b>夜航船</b><em>2 小时前</em></div><p>《雾港》修复版的颗粒保留做得不错，码头那场戏终于不是糊成一片了。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar">灯</span><b>灯下客</b><em>4 小时前</em></div><p>星际远征的杜比视界版高光有点冲，我的显示器峰值不够，星云直接过曝了。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar">林</span><b>林间风</b><em>6 小时前</em></div><p>极光之下冰川篇的渐变很干净，投到投影仪上几乎看不到色带，推荐。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar">旧</span><b>旧胶片</b><em>8 小时前</em></div><p>旧城旧事保留轻微抖动这点我认可，但删减片段画质明显差一截，有点割裂。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar">雨</span><b>雨夜读者</b><em>10 小时前</em></div><p>悬疑侦探社第二季第 5 集换成高码率后好多了，之前雨滴那边全是块。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar">纸</span><b>纸飞机</b><em>12 小时前</em></div><p>纸上飞行的线条很锐，但个别镜头有轻微闪烁，不知道是不是母版问题。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar">深</span><b>深海鱼</b><em>14 小时前</em></div><p>深海信号原盘的暗部确实强，悬浮物都能看清，就是文件太大了。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar">城</span><b>城市散步</b><em>16 小时前</em></div><p>城市边缘我反而觉得 2K 母版就够，手持镜头本来就不追求锐利。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar">静</span><b>静默山</b><em>18 小时前</em></div><p>静默山脉雪山段开 HDR 后细节出来了，之前看 SDR 版本一直觉得白茫茫。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar">长</span><b>长夜列车</b><em>20 小时前</em></div><p>黑白片的灰阶重新调过之后确实舒服，中段不再一团黑。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar">码</span><b>码率控</b><em>22 小时前</em></div><p>建议把每部片的分集码率都列出来，现在只有部分有，查起来还是麻烦。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar">耳</span><b>耳机党</b><em>1 天前</em></div><p>原盘的无损音轨是真的值，低频下潜和压缩版完全两个感觉。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar">小</span><b>小屏幕</b><em>1 天前</em></div><p>手机上看 4K 其实没太大必要，我切回 1080P 高码率反而更流畅。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar">慢</span><b>慢热观众</b><em>2 天前</em></div><p>第一次看这类片源对比，按文里的方法暂停看特写，确实能看出区别。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="news" aria-labelledby="newsTitle">
+        <div class="block-head">
+          <span class="sec-num">09</span>
+          <h2 id="newsTitle">版本资讯</h2>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-wugang61/600/400" width="600" height="400" loading="lazy" alt="雾港第二季4K版本上线资讯配图">
+            <div class="news-main">
+              <b>《雾港》第二季 4K 版本全面替换低码源</b>
+              <span>平台完成全季重编码，雨夜戏码率上限提升，画质参数表同步更新。</span>
+              <time datetime="2026-11-29">2026-11-29</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-hdr33/600/400" width="600" height="400" loading="lazy" alt="HDR片源元数据调整资讯配图">
+            <div class="news-main">
+              <b>多部 HDR 片源调整元数据，暗场亮度重新映射</b>
+              <span>涉及 8 部科幻与纪录片条目，部分设备需重新校色后再观看。</span>
+              <time datetime="2026-11-28">2026-11-28</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-laopian77/600/400" width="600" height="400" loading="lazy" alt="经典老片修复计划资讯配图">
+            <div class="news-main">
+              <b>经典老片修复计划公布下一批片单</b>
+              <span>共 12 部，以 1980 年代剧情片为主，强调保留原始胶片颗粒。</span>
+              <time datetime="2026-11-27">2026-11-27</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-bitime19/600/400" width="600" height="400" loading="lazy" alt="在线观看码率调整资讯配图">
+            <div class="news-main">
+              <b>在线观看码率策略调整，夜间高峰自动降档</b>
+              <span>高峰时段部分条目会切换至较低码率，建议错峰观看高码版本。</span>
+              <time datetime="2026-11-26">2026-11-26</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-donghua52/600/400" width="600" height="400" loading="lazy" alt="动画短片集合集更新资讯配图">
+            <div class="news-main">
+              <b>手绘动画短片集新增两部，边缘锐度受关注</b>
+              <span>新片采用更高码率编码，社区讨论集中在线条锯齿控制上。</span>
+              <time datetime="2026-11-25">2026-11-25</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-yingu43/600/400" width="600" height="400" loading="lazy" alt="蓝光原盘音轨升级资讯配图">
+            <div class="news-main">
+              <b>蓝光原盘音轨升级，多条目补充无损音轨</b>
+              <span>涉及 6 部悬疑与惊悚条目，低频表现成为讨论焦点。</span>
+              <time datetime="2026-11-24">2026-11-24</time>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="related" aria-labelledby="relatedTitle">
+        <div class="block-head">
+          <span class="sec-num">10</span>
+          <h2 id="relatedTitle">延伸方向</h2>
+        </div>
+        <p class="block-desc">与「当下可看」不同，这里是可以继续深挖的方向与条目。</p>
+        <div class="reco-tags">
+          <a href="#deep">胶片颗粒保留对比</a>
+          <a href="#deep">HDR 元数据解读</a>
+          <a href="#guide">暗部死黑判断法</a>
+          <a href="#featured">黑白片灰阶修复</a>
+          <a href="#featured">4:3 画幅保留片单</a>
+          <a href="#faq">伪高清识别方法</a>
+          <a href="#latest">分集码率记录</a>
+          <a href="#rank">画质榜 Top10</a>
+        </div>
+      </section>
+
+      <!-- 11 热门榜单 -->
+      <section class="block" id="rank" aria-labelledby="rankTitle">
+        <div class="block-head">
+          <span class="sec-num">11</span>
+          <h2 id="rankTitle">画质榜 Top10</h2>
+          <span class="sub">按综合画质评分</span>
+        </div>
+        <p class="block-desc">评分综合颗粒保留、暗部层次、色带控制与音轨规格。</p>
+        <ol class="rank-list">
+          <li class="rank-item"><span class="rank-no">1</span><div class="rank-main"><b>深海信号 蓝光原盘</b><span>暗场层次与无损音轨双优</span></div><span class="rank-heat">9.1</span></li>
+          <li class="rank-item"><span class="rank-no">2</span><div class="rank-main"><b>雾港 第一季 4K 修复版</b><span>颗粒保留标杆</span></div><span class="rank-heat">9.2</span></li>
+          <li class="rank-item"><span class="rank-no">3</span><div class="rank-main"><b>星际远征 杜比视界版</b><span>高光细节丰富，设备要求高</span></div><span class="rank-heat">9.0</span></li>
+          <li class="rank-item"><span class="rank-no">4</span><div class="rank-main"><b>极光之下 冰川篇</b><span>渐变平滑，几乎无色带</span></div><span class="rank-heat">8.8</span></li>
+          <li class="rank-item"><span class="rank-no">5</span><div class="rank-main"><b>旧城旧事 4K 修复版</b><span>轻降噪，胶片质感完整</span></div><span class="rank-heat">8.7</span></li>
+          <li class="rank-item"><span class="rank-no">6</span><div class="rank-main"><b>纸上飞行 手绘短片集</b><span>线条边缘锐利</span></div><span class="rank-heat">8.6</span></li>
+          <li class="rank-item"><span class="rank-no">7</span><div class="rank-main"><b>悬疑侦探社 第二季</b><span>高码率版本表现稳定</span></div><span class="rank-heat">8.5</span></li>
+          <li class="rank-item"><span class="rank-no">8</span><div class="rank-main"><b>长夜列车 修复版</b><span>灰阶过渡重新调校</span></div><span class="rank-heat">8.4</span></li>
+          <li class="rank-item"><span class="rank-no">9</span><div class="rank-main"><b>静默山脉 自然篇</b><span>雪山高光需 HDR 支撑</span></div><span class="rank-heat">8.3</span></li>
+          <li class="rank-item"><span class="rank-no">10</span><div class="rank-main"><b>城市边缘</b><span>色温过渡自然</span></div><span class="rank-heat">8.2</span></li>
+        </ol>
+      </section>
+
+    </main>
+
+    <!-- 右辅助栏 -->
+    <aside class="side">
+      <div class="side-box">
+        <h2>站内热榜</h2>
+        <ul class="hot-list">
+          <li><i>01</i><div><a href="#featured">雾港 第二季</a><span>4K 同步上线</span></div></li>
+          <li><i>02</i><div><a href="#featured">星际远征 杜比视界</a><span>IMAX 画幅段</span></div></li>
+          <li><i>03</i><div><a href="#featured">深海信号 蓝光原盘</a><span>无损音轨</span></div></li>
+          <li><i>04</i><div><a href="#featured">极光之下 冰川篇</a><span>60fps 补齐</span></div></li>
+          <li><i>05</i><div><a href="#featured">旧城旧事 4K 修复</a><span>删减片段</span></div></li>
+          <li><i>06</i><div><a href="#featured">悬疑侦探社 第二季</a><span>高码替换</span></div></li>
+        </ul>
+      </div>
+      <div class="side-box">
+        <h2>版本时间线</h2>
+        <div class="timeline">
+          <div class="tl-item"><time>11-29</time><span>雾港 S2E6 4K 上线</span></div>
+          <div class="tl-item"><time>11-28</time><span>极光之下 60fps 补齐</span></div>
+          <div class="tl-item"><time>11-27</time><span>旧城旧事 删减片段</span></div>
+          <div class="tl-item"><time>11-25</time><span>星际远征 画幅补充</span></div>
+          <div class="tl-item"><time>11-22</time><span>长夜列车 灰阶重调</span></div>
+        </div>
+      </div>
+      <div class="side-box">
+        <h2>画质小抄</h2>
+        <p class="side-note">人物特写看皮肤纹理，夜戏暂停看暗部，快速运动看块状，三处都过关再谈码率数字。</p>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <b>一二三四高清版</b>
+        <p>记录高清影视版本的画质差异与上线动态，围绕 4K 修复、蓝光原盘、HDR 片源与码率实测展开，帮助影迷在投入时间前先看清版本。</p>
+      </div>
+      <div class="footer-col">
+        <h3>内容入口</h3>
+        <a href="#featured">精选片单</a>
+        <a href="#latest">更新动态</a>
+        <a href="#category">分类查找</a>
+        <a href="#rank">画质榜</a>
+      </div>
+      <div class="footer-col">
+        <h3>阅读延伸</h3>
+        <a href="#deep">版本差异解析</a>
+        <a href="#guide">观看路径</a>
+        <a href="#faq">常见问题</a>
+        <a href="#news">版本资讯</a>
+      </div>
+      <div class="footer-col">
+        <h3>社区</h3>
+        <a href="#comments">影迷评论</a>
+        <a href="#related">延伸方向</a>
+        <a href="#overview">方向概览</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>页面内容为高清影视资源专题整理，条目名、评分与码率等为示例信息，实际以各平台发布为准。</p>
+      <p>© 2026 一二三四高清版 · 专注版本对照与画质记录</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('siteSearch');
+  var feedback = document.getElementById('searchFeedback');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#latest .update-item, #rank .rank-item, #news .news-item'));
+
+  if(!input) return;
+
+  function clearMarks(){
+    document.querySelectorAll('.search-hit').forEach(function(el){
+      el.classList.remove('search-hit');
+      el.style.outline = '';
+    });
+  }
+
+  function runSearch(){
+    var q = input.value.trim().toLowerCase();
+    clearMarks();
+    if(!q){
+      feedback.classList.remove('show');
+      feedback.textContent = '';
+      cards.forEach(function(c){ c.style.display = ''; });
+      items.forEach(function(i){ i.style.display = ''; });
+      return;
+    }
+    var hits = 0;
+    cards.forEach(function(c){
+      var text = c.textContent.toLowerCase();
+      var ok = text.indexOf(q) !== -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) hits++;
+    });
+    items.forEach(function(i){
+      var text = i.textContent.toLowerCase();
+      i.style.display = text.indexOf(q) !== -1 ? '' : 'none';
+    });
+    feedback.classList.add('show');
+    if(hits === 0){
+      feedback.textContent = '未找到与「' + input.value.trim() + '」匹配的条目，可尝试输入片名、类型或画质关键词。';
+      var grid = document.getElementById('cardGrid');
+      if(grid){
+        grid.style.display = 'none';
+      }
+    }else{
+      feedback.textContent = '找到 ' + hits + ' 个匹配的精选条目，其余栏目已同步筛选。';
+      var grid = document.getElementById('cardGrid');
+      if(grid){ grid.style.display = ''; }
+    }
+  }
+
+  input.addEventListener('input', runSearch);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+})();
+</script>
+
+</body>
+                                                                          </html>
